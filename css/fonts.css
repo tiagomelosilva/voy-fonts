@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "Season Mix";
+  src:
+    url("../fonts/season-mix/Web fonts/SeasonMix-Regular.woff2") format("woff2"),
+    url("../fonts/season-mix/Web fonts/SeasonMix-Regular.woff") format("woff"),
+    url("../fonts/season-mix/SeasonMix-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NB International Pro";
+  src:
+    url("../fonts/nb-international/Web fonts/nbinternationalpro-light-webfont.woff2") format("woff2"),
+    url("../fonts/nb-international/Web fonts/nbinternationalpro-light-webfont.woff") format("woff"),
+    url("../fonts/nb-international/NBInternationalPro-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NB International Pro";
+  src:
+    url("../fonts/nb-international/Web fonts/nbinternationalpro-regular-webfont.woff2") format("woff2"),
+    url("../fonts/nb-international/Web fonts/nbinternationalpro-regular-webfont.woff") format("woff"),
+    url("../fonts/nb-international/NBInternationalPro-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NB International Pro";
+  src:
+    url("../fonts/nb-international/Web fonts/nbinternationalpro-medium-webfont.woff2") format("woff2"),
+    url("../fonts/nb-international/Web fonts/nbinternationalpro-medium-webfont.woff") format("woff"),
+    url("../fonts/nb-international/NBInternationalPro-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
